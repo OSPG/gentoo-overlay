@@ -3,7 +3,7 @@
 
 EAPI=8
 
-inherit cmake
+inherit cmake optfeature
 
 DESCRIPTION=""
 HOMEPAGE="https://git.kropotkin.rocks/david/yamp2"
@@ -12,7 +12,7 @@ if [[ ${PV} == *9999 ]]; then
 	inherit git-r3
 	EGIT_REPO_URI="https://git.kropotkin.rocks/david/${PN}"
 else
-	SRC_URI=""
+	SRC_URI="https://git.kropotkin.rocks/david/${PN}/archive/v${PV}.tar.gz -> ${P}.tar.gz"
 	KEYWORDS="~amd64"
 fi
 
@@ -38,3 +38,7 @@ BDEPEND="
 	dev-util/wayland-scanner
 	virtual/pkgconfig
 "
+
+pkg_postinst() {
+	optfeature "LLM support (lyric translations, ...)" sci-ml/ollama
+}
