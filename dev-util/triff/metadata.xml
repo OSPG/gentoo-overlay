@@ -6,7 +6,7 @@
 		<name>Mazunki Hoksaas</name>
 	</maintainer>
 	<upstream>
-		<remote-id type="github">mazunki/tri</remote-id>
+		<remote-id type="github">mazunki/triff</remote-id>
 	</upstream>
 	<use>
 		<flag name="compare-symlink">Install a compare symlink that acts as `tri compare`</flag>

@@ -7,8 +7,8 @@ ZIG_SLOT="0.17"
 inherit git-r3 zig
 
 DESCRIPTION="Three-way review and merge of files and directory trees"
-HOMEPAGE="https://github.com/mazunki/tri"
-EGIT_REPO_URI="https://github.com/mazunki/tri.git"
+HOMEPAGE="https://github.com/mazunki/triff"
+EGIT_REPO_URI="https://github.com/mazunki/triff.git"
 
 LICENSE="AGPL-3"
 SLOT="0"
