@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>rolferen@gmail.com</email>
+		<name>Mazunki Hoksaas</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">mazunki/tri</remote-id>
+	</upstream>
+	<use>
+		<flag name="compare-symlink">Install a compare symlink that acts as `tri compare`</flag>
+		<flag name="merge-symlink">Install a merge symlink that acts as `tri merge`</flag>
+	</use>
+</pkgmetadata>
