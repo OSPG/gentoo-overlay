@@ -16,6 +16,8 @@ else
 	KEYWORDS="~amd64"
 fi
 
+S="${WORKDIR}/${PN}"
+
 LICENSE="Unlicense"
 SLOT="0"
 
