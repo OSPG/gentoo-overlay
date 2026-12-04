@@ -29,6 +29,7 @@ DEPEND="
 	>=dev-qt/qtmultimedia-6.10:6[ffmpeg]
 	>=dev-qt/qtsvg-6.10:6
 	kde-frameworks/kidletime:6
+	kde-frameworks/kstatusnotifieritem:6=
 	>=media-libs/taglib-2.0:=
 	>=media-video/mpv-0.35:=[libmpv]
 "
