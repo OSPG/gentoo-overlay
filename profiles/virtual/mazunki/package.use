@@ -3,7 +3,8 @@ gui-apps/waybar mpd tray network wifi
 sys-apps/s6 execline
 
 app-text/texlive luatex xetex extra science cjk humanities
-app-admin/keepassxc browser autotype keeshare 
+app-text/texlive-core cjk xetex
+app-admin/keepassxc browser
 
 # enables user+group and service
 net-p2p/qbittorrent webui
@@ -13,10 +14,28 @@ dev-lang/python tk
 
 # enable support for all the things
 app-text/zathura-meta cb djvu pdf
+app-text/zathura synctex
+
+# can't click links or open /dev/stdin with these on
+app-text/zathura -landlock -seccomp
 
 # required for non-png background images
 gui-apps/swaybg gdk-pixbuf
 
-# required to use postgresql on quasselcore server
-net-irc/quassel postgresql
+# client only
+net-irc/quassel -crypt -server
 
+# show temperatures and set cpu affinity
+sys-process/htop caps hwloc lm-sensors
+
+# open sftp:// urls
+media-video/ffmpeg ssh
+
+# required by waybar[tray] and libayatana-appindicator. gtk means gtk2 here
+dev-libs/libdbusmenu -gtk gtk3
+
+# required by app-portage/pfl
+sys-apps/util-linux caps
+
+# required by media-libs/assimp and virtual/minizip
+sys-libs/zlib minizip

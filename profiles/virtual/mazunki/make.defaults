@@ -17,4 +17,6 @@ FFLAGS="${COMMON_FLAGS}"
 L10N="ca en en-GB en-US es nb"
 LC_MESSAGES=C.utf8
 
-USE="vim-syntax"
+CODECS_USE="gstreamer openh264 opus postproc vaapi vpx"
+
+USE="vim-syntax ${CODECS_USE}"
